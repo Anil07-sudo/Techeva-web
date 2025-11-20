@@ -446,7 +446,7 @@
 
 
  .services-section {
-    background-image: url('../images/mitech-processing-contact-bg.png');
+   background-image: url('../images/mitech-processing-contact-bg.png');
    background-size: cover;
    background-position: center;
    background-attachment: fixed;
@@ -533,7 +533,8 @@
 
    background: linear-gradient(to right, #082032, #1c4966);
 
- background-image: url('../images/1.jpg');;
+   background-image: url('../images/1.jpg');
+   ;
 
    background-size: cover;
    background-position: right center;
@@ -858,7 +859,7 @@
    position: relative;
    text-align: center;
    padding: 120px 20px;
-    background-image: url('../images/shape-1-1.png');
+   background-image: url('../images/shape-1-1.png');
    background-size: cover;
    background-position: center;
    background-repeat: no-repeat;
@@ -969,7 +970,7 @@
    position: relative;
    color: #fff;
    padding: 70px 60px 20px;
-  background-image: url('../images/slide3-home1.jpg');
+   background-image: url('../images/slide3-home1.jpg');
    background-size: cover;
    background-position: center;
    background-repeat: no-repeat;
@@ -1164,7 +1165,7 @@
    background: white;
    border-bottom: 1px solid #eee;
    flex-wrap: nowrap;
-   overflow: hidden;
+   overflow: visible;
 
 
    position: fixed;
@@ -1240,7 +1241,7 @@
  }
 
  .plus {
-   color:#9c79cf;
+   color: #9c79cf;
    font-size: 18px;
    font-weight: bold;
    position: absolute;
@@ -1253,9 +1254,11 @@
 
  .menu-items {
    display: flex;
-   align-items: center;
-   gap: 28px;
-   margin-left: auto;
+  align-items: center;
+  justify-content: center;   
+  gap: 25px;                 
+  width: auto;
+  margin: auto;    
  }
 
  .menu-items a {
@@ -1303,7 +1306,7 @@
  .right-tools {
    display: flex;
    align-items: center;
-   gap: 20px;
+   gap: 5px;
    margin-left: auto;
  }
 
@@ -1321,7 +1324,7 @@
    background: none;
    border: none;
    outline: none;
-   width: 140px;
+   width: 100px;
    font-size: 14px;
  }
 
@@ -1349,79 +1352,199 @@
  .social-icons a:hover {
    color: #00c853;
  }
-.Techeva {
-  min-height: 70vh;
+
+ .Techeva {
+   min-height: 70vh;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding-top: 60px;
+
+   background-image: url('../images/techw11.png');
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+ }
+
+
+ .search-logo img {
+   width: 150px;
+   height: auto;
+   margin-bottom: 5px;
+   margin-top: 40px;
+ }
+
+
+ .search-box {
+   width: 600px;
+   background: #fff;
+   display: flex;
+   align-items: center;
+   padding: 12px 18px;
+   border-radius: 50px;
+   box-shadow: 0 4px 20px rgba(31, 45, 121, 0.15);
+   margin-top: 20px;
+ }
+
+ .search-box input {
+   flex: 1;
+   border: none;
+   outline: none;
+   font-size: 16px;
+ }
+
+ .search-actions i {
+   margin-left: 10px;
+   cursor: pointer;
+   font-size: 18px;
+ }
+
+
+ .btns {
+   margin-top: 20px;
+ }
+
+
+ .btns button {
+   padding: 10px 25px;
+   margin: 0 10px;
+   border-radius: 25px;
+   border: none;
+   font-size: 16px;
+   cursor: pointer;
+   background: #264475;
+   color: white;
+   transition: background-color 0.3s ease, transform 0.1s ease;
+ }
+
+
+ .btns button:hover {
+   background: #0a7cff;
+   color: #fff;
+ }
+
+
+ .btns button:active {
+   transform: scale(0.96);
+ }
+
+
+
+
+.menu-items .dropdown {
+  position: relative;
+}
+
+.menu-items .drop-btn {
+  padding: 10px 15px;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  padding-top: 60px;
-
-  background-image: url('../images/techw11.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  gap: 6px;
+  color: #141617;
+  font-weight: 500;
+  cursor: pointer;
 }
 
 
-.search-logo img {
-  width: 150px;
-  height: auto;
-  margin-bottom: 5px;
-  margin-top: 40px;
+.menu-items .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  width: 260px;
+  padding: 0;
+  border-left: 3px solid #00a3c8;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  border-radius: 4px;
+  display: none;
+  z-index: 99999;
 }
 
 
-.search-box {
-  width: 600px;
-  background: #fff;
+.menu-items .dropdown:hover .dropdown-menu {
+  display: block !important;
+}
+
+
+.dropdown-menu a,
+.submenu-title {
+  padding: 12px 20px;
   display: flex;
+  justify-content: space-between;
   align-items: center;
-  padding: 12px 18px;
-  border-radius: 50px;
-  box-shadow: 0 4px 20px rgba(31, 45, 121, 0.15);
-  margin-top: 20px;
+  font-size: 15px;
+  color: #333;
+  text-decoration: none;
+  border-bottom: 1px solid #f3f3f3;
+  white-space: nowrap;
 }
 
-.search-box input {
-  flex: 1;
-  border: none;
-  outline: none;
-  font-size: 16px;
-}
-
-.search-actions i {
-  margin-left: 10px;
-  cursor: pointer;
-  font-size: 18px;
+.dropdown-menu a:hover,
+.submenu-title:hover {
+  background: #e9eff5;
 }
 
 
-.btns {
-  margin-top: 20px;
+.dropdown .fa-caret-down {
+  transform: none !important;
+}
+
+.submenu {
+  position: relative;
+}
+
+.submenu-items {
+  position: absolute;
+  top: 0;
+  left: 260px;
+  background: white;
+  width: 260px;
+  padding: 10px 0;
+  border-left: 1px solid #ccc;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  display: none;
+}
+
+.submenu:hover > .submenu-items {
+  display: block !important;
 }
 
 
-.btns button {
-  padding: 10px 25px;
-  margin: 0 10px;
-  border-radius: 25px;
-  border: none;
-  font-size: 16px;
-  cursor: pointer;
-  background: #264475;   
-  color: white;
-  transition: background-color 0.3s ease, transform 0.1s ease;
-}
-
-
-.btns button:hover {
-  background: #0a7cff;   
+.submenu:hover > .submenu-title {
+  background: #4d5b68;
   color: #fff;
 }
 
 
-.btns button:active {
-  transform: scale(0.96);
+
+
+.menu-items .dropdown:nth-of-type(3) .dropdown-menu {
+  width: 450px; 
 }
 
+
+.menu-items .dropdown:nth-of-type(3) .dropdown-menu a,
+.menu-items .dropdown:nth-of-type(3) .submenu-title {
+  padding: 14px 22px;
+  white-space: nowrap;   
+}
+
+
+
+
+
+.menu-items .dropdown:nth-of-type(3) .submenu-items {
+  width: 400px;     
+  left: 450px;      
+}
+
+
+.menu-items .dropdown:nth-of-type(3) .submenu-items a {
+  white-space: nowrap;
+  padding: 12px 20px;
+}
+
+.dropdown .dropdown-menu{
+  width: 200px;
+}
 
